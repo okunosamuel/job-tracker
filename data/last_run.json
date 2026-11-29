@@ -1,26 +1,31 @@
 {
-  "started_at": "2026-11-28T11:39:20.012413+00:00",
-  "finished_at": "2026-11-28T11:49:01.660309+00:00",
-  "found": 142,
-  "added": 39,
-  "removed": 6,
+  "started_at": "2026-11-29T11:41:48.537250+00:00",
+  "finished_at": "2026-11-29T11:52:14.159121+00:00",
+  "found": 141,
+  "added": 18,
+  "removed": 0,
   "source_counts": {
     "kpmg": 254,
-    "deloitte": 60,
-    "workday": 85,
-    "adzuna": 250,
-    "jobbank": 157,
-    "indeed": 430,
-    "linkedin": 290
+    "deloitte": 57,
+    "workday": 154,
+    "adzuna": 279,
+    "jobbank": 153,
+    "indeed": 382,
+    "linkedin": 275
   },
   "errors": [
     "[workday:RBC] 'cyber': HTTPSConnectionPool(host='rbc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/rbc/RBCGLOBAL1/jobs (Caused by Res",
     "[workday:TD Bank] 'cyber': HTTPSConnectionPool(host='td.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/td/TD_Bank_Careers/jobs (Caused by ",
     "[workday:BMO] 'cyber': HTTPSConnectionPool(host='bmo.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/bmo/External/jobs (Caused by Respo",
-    "[workday:CIBC] 'cyber': HTTPSConnectionPool(host='cibc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/cibc/search/jobs (Caused by Respo",
+    "[workday:CIBC] 'security analyst': HTTPSConnectionPool(host='cibc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/cibc/search/jobs (Caused by Respo",
+    "[workday:CIBC] 'IT risk': HTTPSConnectionPool(host='cibc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/cibc/search/jobs (Caused by Respo",
+    "[workday:CIBC] 'technology risk': HTTPSConnectionPool(host='cibc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/cibc/search/jobs (Caused by Respo",
     "[workday:PwC] 'cyber': HTTPSConnectionPool(host='pwc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/pwc/Global_Experienced_Careers/job",
-    "[workday:PwC] 'cyber': HTTPSConnectionPool(host='pwc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/pwc/Global_Campus_Careers/jobs (Ca",
+    "[workday:PwC] 'security analyst': HTTPSConnectionPool(host='pwc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/pwc/Global_Campus_Careers/jobs (Ca",
+    "[workday:PwC] 'GRC': HTTPSConnectionPool(host='pwc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/pwc/Global_Campus_Careers/jobs (Ca",
+    "[workday:PwC] 'new grad technology': HTTPSConnectionPool(host='pwc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/pwc/Global_Campus_Careers/jobs (Ca",
     "[workday:Manulife] 'cyber': HTTPSConnectionPool(host='manulife.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/manulife/MFCJH_Jobs/jobs (Cau",
+    "[workday:Sun Life] 'cyber': HTTPSConnectionPool(host='sunlife.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/sunlife/Experienced-Jobs/jobs ",
     "[email] Gmail rejected the login: check GMAIL_ADDRESS is the account the app password was made on (535)"
   ]
 }
