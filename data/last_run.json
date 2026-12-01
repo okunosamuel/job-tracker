@@ -1,17 +1,17 @@
 {
-  "started_at": "2026-11-30T11:51:19.734160+00:00",
-  "finished_at": "2026-11-30T12:01:42.181909+00:00",
-  "found": 130,
-  "added": 25,
-  "removed": 0,
+  "started_at": "2026-12-01T13:02:01.524661+00:00",
+  "finished_at": "2026-12-01T13:11:52.697205+00:00",
+  "found": 108,
+  "added": 32,
+  "removed": 5,
   "source_counts": {
     "kpmg": 254,
-    "deloitte": 55,
+    "deloitte": 61,
     "workday": 0,
-    "adzuna": 248,
-    "jobbank": 160,
-    "indeed": 299,
-    "linkedin": 415
+    "adzuna": 187,
+    "jobbank": 152,
+    "indeed": 300,
+    "linkedin": 355
   },
   "errors": [
     "[workday:RBC] 'cyber': HTTPSConnectionPool(host='rbc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/rbc/RBCGLOBAL1/jobs (Caused by Res",
