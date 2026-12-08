@@ -1,20 +1,20 @@
 {
-  "started_at": "2026-12-07T11:48:48.037862+00:00",
-  "finished_at": "2026-12-07T11:58:28.443285+00:00",
-  "found": 140,
-  "added": 21,
+  "started_at": "2026-12-08T11:52:13.528200+00:00",
+  "finished_at": "2026-12-08T12:02:59.122095+00:00",
+  "found": 168,
+  "added": 56,
   "removed": 0,
   "source_counts": {
-    "kpmg": 254,
-    "deloitte": 56,
-    "workday": 0,
-    "adzuna": 259,
+    "kpmg": 266,
+    "deloitte": 54,
+    "workday": 103,
+    "adzuna": 241,
     "jobbank": 162,
-    "indeed": 266,
-    "linkedin": 285
+    "indeed": 301,
+    "linkedin": 375
   },
   "errors": [
-    "[workday:RBC] 'cyber': HTTPSConnectionPool(host='rbc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/rbc/RBCGLOBAL1/jobs (Caused by Res",
+    "[workday:RBC] 'service desk': HTTPSConnectionPool(host='rbc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/rbc/RBCGLOBAL1/jobs (Caused by Res",
     "[workday:TD Bank] 'cyber': HTTPSConnectionPool(host='td.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/td/TD_Bank_Careers/jobs (Caused by ",
     "[workday:BMO] 'cyber': HTTPSConnectionPool(host='bmo.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/bmo/External/jobs (Caused by Respo",
     "[workday:CIBC] 'cyber': HTTPSConnectionPool(host='cibc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/cibc/search/jobs (Caused by Respo",
@@ -22,6 +22,7 @@
     "[workday:PwC] 'cyber': HTTPSConnectionPool(host='pwc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/pwc/Global_Campus_Careers/jobs (Ca",
     "[workday:Manulife] 'cyber': HTTPSConnectionPool(host='manulife.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/manulife/MFCJH_Jobs/jobs (Cau",
     "[workday:Sun Life] 'cyber': HTTPSConnectionPool(host='sunlife.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/sunlife/Experienced-Jobs/jobs ",
+    "[adzuna] 'network technician': HTTPSConnectionPool(host='api.adzuna.com', port=443): Max retries exceeded with url: /v1/api/jobs/ca/search/1?app_id=82cd353c&app_key=dc1b3e26f85363acb18015cc1f",
     "[email] Gmail rejected the login: check GMAIL_ADDRESS is the account the app password was made on (535)"
   ]
 }
