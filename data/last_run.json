@@ -1,17 +1,17 @@
 {
-  "started_at": "2026-12-16T04:54:57.758612+00:00",
-  "finished_at": "2026-12-16T05:04:26.585069+00:00",
-  "found": 123,
-  "added": 26,
-  "removed": 31,
+  "started_at": "2026-12-16T20:07:31.805827+00:00",
+  "finished_at": "2026-12-16T20:36:23.248268+00:00",
+  "found": 131,
+  "added": 34,
+  "removed": 19,
   "source_counts": {
-    "kpmg": 272,
+    "kpmg": 266,
     "deloitte": 58,
     "workday": 0,
-    "adzuna": 207,
-    "jobbank": 139,
-    "indeed": 380,
-    "linkedin": 254
+    "adzuna": 259,
+    "jobbank": 130,
+    "indeed": 413,
+    "linkedin": 190
   },
   "errors": [
     "[workday:RBC] 'cyber': HTTPSConnectionPool(host='rbc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/rbc/RBCGLOBAL1/jobs (Caused by Res",
@@ -22,6 +22,12 @@
     "[workday:PwC] 'cyber': HTTPSConnectionPool(host='pwc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/pwc/Global_Campus_Careers/jobs (Ca",
     "[workday:Manulife] 'cyber': HTTPSConnectionPool(host='manulife.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/manulife/MFCJH_Jobs/jobs (Cau",
     "[workday:Sun Life] 'cyber': HTTPSConnectionPool(host='sunlife.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/sunlife/Experienced-Jobs/jobs ",
+    "[jobbank] 'technology risk': HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?searchstring=technology+risk&sort=D&fage=7&location",
+    "[jobbank] 'security analyst': HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?searchstring=security+analyst&sort=D&fage=7&locatio",
+    "[jobbank] 'cybersecurity analyst': HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?searchstring=cybersecurity+analyst&sort=D&fage=7&lo",
+    "[jobbank] 'network administrator': HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?searchstring=network+administrator&sort=D&fage=7&lo",
+    "[jobbank] 'network technician': HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?searchstring=network+technician&sort=D&fage=7&locat",
+    "[jobbank] '2027 new grad consulting': HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?searchstring=2027+new+grad+consulting&sort=D&fage=7",
     "[email] Gmail rejected the login: check GMAIL_ADDRESS is the account the app password was made on (535)"
   ]
 }
